@@ -1,7 +1,7 @@
 import { ChevronDown, FileText, Link2, MessageSquareText } from 'lucide-react'
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { EXAMPLES, analyze, fromFragment, type Inputs } from '@kiln/core'
-import { ContextPanel, DockerfilePanel } from './components/Inputs.tsx'
+import { ChangePanel, DockerfilePanel, FilesPanel } from './components/Inputs.tsx'
 import { ExplainPanel, SharePanel } from './components/Panels.tsx'
 import { Suggested } from './components/Suggested.tsx'
 import { Rail } from './components/Ticket.tsx'
@@ -119,7 +119,8 @@ export function App() {
               <FileText size={14} aria-hidden="true" /> Example with a made-up project: {example.story}
             </p>
           )}
-          <ContextPanel inputs={inputs} report={report} onChange={change} />
+          <ChangePanel inputs={inputs} report={report} onChange={change} />
+          <FilesPanel inputs={inputs} report={report} onChange={change} />
           {has && (
             <section className="panel tabs" ref={tabsRef} aria-label="Share and explain">
               <div className="tablist" role="tablist">

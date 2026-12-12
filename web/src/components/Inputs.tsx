@@ -5,7 +5,7 @@ type Set = (patch: Partial<Inputs>) => void
 export function DockerfilePanel({ inputs, report, onChange }: { inputs: Inputs; report: Report; onChange: Set }) {
   const problems = report.current.df.problems
   return (
-    <section className="panel" aria-labelledby="df-h">
+    <section className="panel p-df" aria-labelledby="df-h">
       <h2 id="df-h" className="panel-title">
         Dockerfile
       </h2>
@@ -31,12 +31,11 @@ export function DockerfilePanel({ inputs, report, onChange }: { inputs: Inputs; 
   )
 }
 
-export function ContextPanel({ inputs, report, onChange }: { inputs: Inputs; report: Report; onChange: Set }) {
+export function ChangePanel({ inputs, report, onChange }: { inputs: Inputs; report: Report; onChange: Set }) {
   const quick = presets(inputs.files)
-  const sent = report.current.context.length - (inputs.git && report.gitInContext ? 4 : 0)
   return (
-    <section className="panel" aria-labelledby="ctx-h">
-      <h2 id="ctx-h" className="panel-title">
+    <section className="panel p-change" aria-labelledby="change-h">
+      <h2 id="change-h" className="panel-title">
         The order
       </h2>
       <div className="panel-body">
@@ -62,6 +61,19 @@ export function ContextPanel({ inputs, report, onChange }: { inputs: Inputs; rep
             )}
           </p>
         </div>
+      </div>
+    </section>
+  )
+}
+
+export function FilesPanel({ inputs, report, onChange }: { inputs: Inputs; report: Report; onChange: Set }) {
+  const sent = report.current.context.length - (inputs.git && report.gitInContext ? 4 : 0)
+  return (
+    <section className="panel p-files" aria-labelledby="files-h">
+      <h2 id="files-h" className="panel-title">
+        The build context
+      </h2>
+      <div className="panel-body">
         <div className="field">
           <label className="field-label" htmlFor="files-input">
             Project files

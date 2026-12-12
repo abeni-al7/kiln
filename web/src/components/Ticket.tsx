@@ -1,7 +1,7 @@
 import type { Build, Report, Side } from '@kiln/core'
 
 /** One build as a kitchen ticket: line items held (cached) or fired (rebuilt), stage by stage. */
-function Ticket({ title, side, order, corrected, seq }: { title: string; side: Side; order: string[]; corrected?: Set<string>; seq: string }) {
+function Ticket({ title, side, order, corrected, seq, scale }: { title: string; side: Side; order: string[]; corrected?: Set<string>; seq: string; scale: number }) {
   const b: Build = side.build
   const stamped = b.firstMiss
   return (
@@ -51,6 +51,12 @@ function Ticket({ title, side, order, corrected, seq }: { title: string; side: S
         <span className="mono">
           ~{b.seconds}s <span className="of">of {b.cold}s</span>
         </span>
+        {/* Both tickets share one scale, the larger cold build, so the bars compare directly. */}
+        <span className="fire-scale" aria-hidden="true">
+          <span className="fire-cold" style={{ width: `${(b.cold / scale) * 100}%` }}>
+            <span className="fire-hot" style={{ width: `${b.cold ? (b.seconds / b.cold) * 100 : 0}%` }} />
+          </span>
+        </span>
       </footer>
     </article>
   )
@@ -61,17 +67,18 @@ export function Rail({ report }: { report: Report }) {
     report.suggestion.side.df.stages.flatMap((s) => s.steps.map((x) => x.text)).filter((t) => !report.current.df.stages.some((s) => s.steps.some((x) => x.text === t))),
   )
   const same = report.suggestion.changes.length === 0
+  const scale = Math.max(1, report.current.build.cold, report.suggestion.side.build.cold)
   return (
-    <section className="panel" id="rail" aria-labelledby="rail-h">
-      <h2 id="rail-h" className="panel-title">
-        The rail
-      </h2>
-      <p className="panel-intro">Each ticket is one build of this change. Held steps come from the cache; fired steps run again, with the seconds they roughly take. The stamp marks the step where the cache was lost.</p>
-      <div className={`rail${same ? ' is-single' : ''}`}>
-        <Ticket title="This Dockerfile" side={report.current} order={report.changed} seq="No. 1" />
-        {!same && <Ticket title="Corrected" side={report.suggestion.side} order={report.changed} corrected={changedSteps} seq="No. 2" />}
+    <section className="pass" id="rail" aria-labelledby="rail-h">
+      <div className="pass-head">
+        <h2 id="rail-h">The rail</h2>
+        <p>One ticket per build of this change. Held steps come from the cache; fired steps run again, with rough seconds. The stamp marks where the cache was lost.</p>
       </div>
-      {same && <p className="panel-intro rail-note">Nothing to correct: the same order fires the same steps with any reordering Kiln knows.</p>}
+      <div className={`rail${same ? ' is-single' : ''}`}>
+        <Ticket title="This Dockerfile" side={report.current} order={report.changed} seq="No. 1" scale={scale} />
+        {!same && <Ticket title="Corrected" side={report.suggestion.side} order={report.changed} corrected={changedSteps} seq="No. 2" scale={scale} />}
+      </div>
+      {same && <p className="pass-note">Nothing to correct: no reordering Kiln knows fires fewer steps for this order.</p>}
     </section>
   )
 }

@@ -399,10 +399,6 @@ a {
   text-wrap: balance;
 }
 
-.verdict.is-busted .verdict-text h2,
-.verdict.is-slow .verdict-text h2 {
-  color: var(--amber-ink);
-}
 
 .verdict-text p {
   max-width: 48ch;
@@ -464,7 +460,6 @@ a {
 
 .findings li.is-lit {
   background: var(--hood-tint);
-  box-shadow: inset 4px 0 0 var(--hood);
 }
 
 .findings p {
@@ -683,7 +678,7 @@ a {
   background: var(--sheet-2);
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 900px) {
   .work {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -694,7 +689,7 @@ a {
     display: contents;
   }
 
-  .col-left > .panel:first-child {
+  .p-df {
     order: 1;
   }
 
@@ -703,7 +698,7 @@ a {
     margin-top: 0;
   }
 
-  .col-left > .panel:nth-of-type(2) {
+  .p-change {
     order: 3;
   }
 
@@ -711,8 +706,12 @@ a {
     order: 4;
   }
 
-  .tabs {
+  .p-files {
     order: 5;
+  }
+
+  .tabs {
+    order: 6;
   }
 
   .df-input {
@@ -825,13 +824,54 @@ a {
 }
 
 /* The rail: tickets hung side by side at the same scale. */
+/* The pass: a stainless field with a steel rod the tickets hang from. */
+.pass {
+  padding: var(--s-4) var(--s-5) var(--s-5);
+  border: 1px solid var(--steel);
+  background: var(--pass);
+}
+
+.pass-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-1) var(--s-4);
+  margin-bottom: var(--s-4);
+}
+
+.pass-head h2 {
+  font-size: 1.1875rem;
+}
+
+.pass-head p {
+  max-width: 70ch;
+  color: var(--ink-2);
+  font-size: 0.9375rem;
+}
+
+.pass-note {
+  margin-top: var(--s-4);
+  color: var(--ink-2);
+}
+
 .rail {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--s-5);
-  margin: 0 var(--s-5) var(--s-5);
   padding-top: var(--s-4);
-  border-top: 6px solid var(--steel);
+}
+
+/* The rod. */
+.rail::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: calc(-1 * var(--s-2));
+  right: calc(-1 * var(--s-2));
+  height: 10px;
+  border: 1px solid var(--ink-3);
+  background: linear-gradient(var(--steel-lit), var(--steel));
 }
 
 .rail.is-single {
@@ -839,15 +879,24 @@ a {
   max-width: 640px;
 }
 
-.rail-note {
-  padding-top: 0;
-}
-
 .ticket {
   position: relative;
   align-self: start;
   border: 1px solid var(--rule);
+  border-top: 0;
   background: var(--paper);
+}
+
+/* The clip that holds the ticket under the rod. */
+.ticket::after {
+  content: '';
+  position: absolute;
+  top: -18px;
+  left: calc(50% - 14px);
+  width: 28px;
+  height: 22px;
+  border: 1px solid var(--ink-3);
+  background: var(--steel-lit);
 }
 
 /* The torn top edge, where the ticket came off the printer. */
@@ -943,7 +992,14 @@ a {
 /* Fired: printed on the heat-lamp band. */
 .item.is-rebuilt {
   background: var(--amber-tint);
-  box-shadow: inset 4px 0 0 var(--amber);
+}
+
+.item.is-rebuilt + .item:not(.is-rebuilt) {
+  border-top: 1px solid var(--amber);
+}
+
+.item:not(.is-rebuilt) + .item.is-rebuilt {
+  border-top: 1px solid var(--amber);
 }
 
 .item.is-rebuilt .item-state {
@@ -980,11 +1036,30 @@ a {
 
 .ticket-foot {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
+  row-gap: var(--s-2);
   padding: var(--s-3) var(--s-4);
   border-top: 2px solid var(--ink);
   font-weight: 700;
+}
+
+.fire-scale {
+  flex-basis: 100%;
+  height: 10px;
+}
+
+.fire-cold {
+  display: block;
+  height: 100%;
+  border: 1px solid var(--ink);
+}
+
+.fire-hot {
+  display: block;
+  height: 100%;
+  background: var(--amber);
 }
 
 .ticket-foot .of {
@@ -1023,10 +1098,19 @@ a {
 }
 
 @media (max-width: 760px) {
+  .df-input {
+    height: 220px;
+  }
+
+  .pass {
+    padding-inline: var(--s-3);
+  }
+
   .rail {
     grid-template-columns: minmax(0, 1fr);
-    margin-inline: var(--s-4);
+    row-gap: var(--s-6);
   }
+
 
   .changes {
     padding-inline: calc(var(--s-4) + 18px) var(--s-4);

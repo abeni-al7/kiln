@@ -8,7 +8,7 @@ export function VerdictBand({ report }: { report: Report }) {
   const fired = report.current.build.stages.reduce((n, s) => n + s.steps.filter((x) => x.status === 'rebuilt').length, 0)
   const facts: [string, string, boolean][] = [
     ['Fire time now', `~${report.current.build.seconds}s`, report.saved > 0],
-    ['With the corrections', `~${report.suggestion.side.build.seconds}s`, false],
+    ['With the corrections', report.suggestion.changes.length ? `~${report.suggestion.side.build.seconds}s` : 'nothing to change', false],
     ['Steps fired', String(fired), false],
     ['Whole build, no cache', `~${report.current.build.cold}s`, false],
   ]
