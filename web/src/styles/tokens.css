@@ -1,0 +1,44 @@
+:root {
+  /* The pass: brushed stainless, the rail, thermal ticket paper. */
+  --ground: #dfe1e1;
+  --steel: #8e9596;
+  --sheet: #fbfbfa;
+  --sheet-2: #f0f1f0;
+  --paper: #fffefa;
+  --rule: #c4c8c8;
+  --rule-2: #dde0e0;
+
+  --ink: #17191a;
+  --ink-2: #474d4f;
+  --ink-3: #636a6c;
+
+  /* Range-hood steel. */
+  --hood: #24282b;
+  --hood-2: #383e42;
+  --hood-tint: #e2e6e8;
+  --on-hood: #eef0f0;
+  --on-hood-2: #b9c0c3;
+
+  /* Heat-lamp amber: fired steps, their seconds and the stamp only. */
+  --amber: #d9730d;
+  --amber-ink: #9c4f00;
+  --amber-tint: #fcefdf;
+  /* Ballpoint blue: the chef's corrections only. */
+  --pen: #1f4fb3;
+  --pen-tint: #e5ecfa;
+  /* Danger red: high findings only. */
+  --red: #b3261e;
+  --red-ink: #941f19;
+
+  --sans: 'Barlow', system-ui, sans-serif;
+  --mono: 'Martian Mono', ui-monospace, monospace;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
