@@ -5,3 +5,16 @@ dist/
 .env.*
 .impeccable/hook.cache.json
 .impeccable/config.local.json
+
+# kept out of the repo
+!.env.example
+.DS_Store
+.rederive/
+coverage/
+*.tsbuildinfo
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+**/.impeccable/questions/
+**/.impeccable/mocks/
+**/.impeccable/review/
