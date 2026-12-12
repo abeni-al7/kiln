@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T18:42:19+00:00",
+  "title": "Design System: Kiln",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Stainless Ground",
+        "canonical": "#dfe1e1",
+        "oklch": "oklch(90.8% 0.002 197)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262727",
+          "#444545",
+          "#656666",
+          "#888989",
+          "#adaeae",
+          "#d0d1d1",
+          "#eeefef"
+        ]
+      },
+      "steel": {
+        "role": "neutral",
+        "displayName": "Brushed Steel",
+        "canonical": "#8e9596",
+        "oklch": "oklch(66.4% 0.008 207)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242727",
+          "#424646",
+          "#626768",
+          "#848b8b",
+          "#aaafb0",
+          "#ced2d2",
+          "#eceff0"
+        ]
+      },
+      "steel-lit": {
+        "role": "neutral",
+        "displayName": "Steel, Lit",
+        "canonical": "#c9cecf",
+        "oklch": "oklch(84.8% 0.006 211)",
+        "tonalRamp": [
+          "#0a0b0b",
+          "#252727",
+          "#434646",
+          "#636768",
+          "#868a8b",
+          "#abafaf",
+          "#cfd1d2",
+          "#edefef"
+        ]
+      },
+      "pass": {
+        "role": "neutral",
+        "displayName": "Pass Steel",
+        "canonical": "#cfd4d4",
+        "oklch": "oklch(86.6% 0.005 197)",
+        "tonalRamp": [
+          "#0a0b0b",
+          "#252727",
+          "#434646",
+          "#636767",
+          "#868a8a",
+          "#abafaf",
+          "#cfd1d1",
+          "#edefef"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "#fbfbfa",
+        "oklch": "oklch(98.8% 0.001 106)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454544",
+          "#666665",
+          "#898988",
+          "#aeaead",
+          "#d1d1d0",
+          "#eeeeee"
+        ]
+      },
+      "sheet-2": {
+        "role": "neutral",
+        "displayName": "Sheet, Shaded",
+        "canonical": "#f0f1f0",
+        "oklch": "oklch(95.7% 0.002 146)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#656665",
+          "#888988",
+          "#adaead",
+          "#d0d1d0",
+          "#eeeeee"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Thermal Paper",
+        "canonical": "#fffefa",
+        "oklch": "oklch(99.7% 0.005 95)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#272625",
+          "#454543",
+          "#676663",
+          "#8a8986",
+          "#afaeab",
+          "#d1d1cf",
+          "#efeeed"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#c4c8c8",
+        "oklch": "oklch(83.0% 0.004 197)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252727",
+          "#434545",
+          "#646767",
+          "#868a8a",
+          "#acaeae",
+          "#cfd1d1",
+          "#edefef"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Faint Rule",
+        "canonical": "#dde0e0",
+        "oklch": "oklch(90.4% 0.003 197)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262727",
+          "#444545",
+          "#646666",
+          "#878a8a",
+          "#acaeae",
+          "#d0d1d1",
+          "#edefef"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#17191a",
+        "oklch": "oklch(21.2% 0.004 229)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262727",
+          "#444546",
+          "#646667",
+          "#87898b",
+          "#acaeaf",
+          "#d0d1d2",
+          "#edefef"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink, Second",
+        "canonical": "#474d4f",
+        "oklch": "oklch(41.5% 0.008 220)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242728",
+          "#424647",
+          "#626769",
+          "#848a8c",
+          "#aaafb1",
+          "#ced2d3",
+          "#eceff0"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink, Third",
+        "canonical": "#636a6c",
+        "oklch": "oklch(51.9% 0.009 217)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242728",
+          "#424647",
+          "#616769",
+          "#848b8d",
+          "#a9afb1",
+          "#cdd2d3",
+          "#eceff0"
+        ]
+      },
+      "hood": {
+        "role": "primary",
+        "displayName": "Range-Hood Steel",
+        "canonical": "#24282b",
+        "oklch": "oklch(27.4% 0.008 240)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#252728",
+          "#434548",
+          "#63676a",
+          "#858a8d",
+          "#abaeb1",
+          "#ced1d4",
+          "#eceff0"
+        ]
+      },
+      "hood-2": {
+        "role": "primary",
+        "displayName": "Range-Hood Steel, Lit",
+        "canonical": "#383e42",
+        "oklch": "oklch(36.0% 0.011 237)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242728",
+          "#424648",
+          "#61676b",
+          "#848a8f",
+          "#a9afb2",
+          "#cdd2d4",
+          "#eceff1"
+        ]
+      },
+      "hood-tint": {
+        "role": "primary",
+        "displayName": "Hood Tint",
+        "canonical": "#e2e6e8",
+        "oklch": "oklch(92.2% 0.005 229)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252727",
+          "#434546",
+          "#646768",
+          "#868a8b",
+          "#abaeb0",
+          "#cfd1d2",
+          "#edefef"
+        ]
+      },
+      "on-hood": {
+        "role": "primary",
+        "displayName": "Hood Lettering",
+        "canonical": "#eef0f0",
+        "oklch": "oklch(95.4% 0.002 197)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262727",
+          "#444545",
+          "#656666",
+          "#888989",
+          "#adaeae",
+          "#d0d1d1",
+          "#eeefef"
+        ]
+      },
+      "on-hood-2": {
+        "role": "primary",
+        "displayName": "Hood Lettering, Dim",
+        "canonical": "#b9c0c3",
+        "oklch": "oklch(80.3% 0.009 225)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242728",
+          "#424647",
+          "#626769",
+          "#848a8d",
+          "#aaafb1",
+          "#ced2d3",
+          "#eceff0"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Heat-Lamp Amber",
+        "canonical": "#d9730d",
+        "oklch": "oklch(65.9% 0.159 56)",
+        "tonalRamp": [
+          "#170600",
+          "#401b00",
+          "#6d3300",
+          "#9e4c00",
+          "#cc6c0e",
+          "#e79960",
+          "#ffc298",
+          "#ffe4c5"
+        ]
+      },
+      "amber-ink": {
+        "role": "secondary",
+        "displayName": "Heat-Lamp Amber Ink",
+        "canonical": "#9c4f00",
+        "oklch": "oklch(51.2% 0.127 55)",
+        "tonalRamp": [
+          "#150701",
+          "#3b1e07",
+          "#663713",
+          "#945320",
+          "#c0743a",
+          "#dd9e73",
+          "#f7c5a4",
+          "#ffe6cd"
+        ]
+      },
+      "amber-tint": {
+        "role": "secondary",
+        "displayName": "Heat-Lamp Band",
+        "canonical": "#fcefdf",
+        "oklch": "oklch(95.8% 0.025 73)",
+        "tonalRamp": [
+          "#0d0b08",
+          "#2a2620",
+          "#4b443b",
+          "#6e6459",
+          "#928779",
+          "#b6aca1",
+          "#d7d0c7",
+          "#f3eee7"
+        ]
+      },
+      "pen": {
+        "role": "tertiary",
+        "displayName": "Ballpoint Blue",
+        "canonical": "#1f4fb3",
+        "oklch": "oklch(45.8% 0.168 263)",
+        "tonalRamp": [
+          "#030a1d",
+          "#11244b",
+          "#24427f",
+          "#3762b7",
+          "#5385e8",
+          "#83adfe",
+          "#b0d1ff",
+          "#d6efff"
+        ]
+      },
+      "pen-tint": {
+        "role": "tertiary",
+        "displayName": "Ballpoint Tint",
+        "canonical": "#e5ecfa",
+        "oklch": "oklch(94.2% 0.020 264)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#24262b",
+          "#41454c",
+          "#616670",
+          "#838995",
+          "#a9aeb8",
+          "#cdd1d9",
+          "#eceef4"
+        ]
+      },
+      "red": {
+        "role": "tertiary",
+        "displayName": "Danger Red",
+        "canonical": "#b3261e",
+        "oklch": "oklch(50.1% 0.178 29)",
+        "tonalRamp": [
+          "#1a0302",
+          "#46120e",
+          "#77251e",
+          "#ac392f",
+          "#dd584a",
+          "#f78b7d",
+          "#ffb8ab",
+          "#ffddd2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "the verdict sentence only."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "\"Kiln\" beside its stroked hearth glyph; the empty-state heading uses the same size."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "panel titles, \"The rail\", and ticket titles (blue on the Corrected ticket)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "running text; intros capped at 75ch, findings at 80ch, the verdict line at 48ch, the rail intro at 70ch, footer at 90ch."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "hints, chips, finding locations, the example story, the rail intro, footer."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "every button; tabs use 1rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Examples menu descriptions, the \"corrected\" note; the stamp is this size at 700; suggested file names are mono 700 at this size."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "severity tags."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "textareas, ticket line items, verdict values (700), suggested-file source, inline code."
+      },
+      "ticket-small": {
+        "displayName": "Ticket Small",
+        "purpose": "the tear line with its stage (700), the order line, the sequence number, the reason inside the stamp, line numbers of suggested files; the \"new\" marker is sans 700 at this size."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tab-selected-rule",
+        "value": "inset 0 3px 0 var(--ink)",
+        "purpose": "Top rule on the selected Share/Explain tab; a rule, not elevation. The system has no elevation shadows."
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid var(--hood); outline-offset: 2px",
+      "purpose": "All focusable elements; hood lettering on the hood band; inputs swap the ring for an ink border; menu items use a -2px offset."
+    },
+    "selection": {
+      "value": "background var(--hood-tint), color var(--ink)",
+      "purpose": "Text selection."
+    },
+    "rail": {
+      "rod": "10px bar, 1px var(--ink-3) border, linear-gradient(var(--steel-lit), var(--steel)), 8px overhang each side",
+      "clip": "28px x 22px var(--steel-lit) block, 1px var(--ink-3) border, top -18px, centred",
+      "tornEdge": "6px zigzag of 8px teeth in var(--paper), two 135deg/225deg hard-stop gradients",
+      "tearLine": "1px dashed var(--ink-3) between stages",
+      "firedEdge": "1px var(--amber) above and below a run of fired lines",
+      "stamp": "2px var(--amber-ink) frame, rotate(-1deg)",
+      "fireScale": "10px bar; outline 1px var(--ink) at cold/scale width, var(--amber) fill at fired/cold; scale = larger cold build of the two tickets",
+      "purpose": "The signature ticket rail."
+    },
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions."
+      },
+      {
+        "name": "state",
+        "value": "160ms",
+        "purpose": "Button background and border changes."
+      },
+      {
+        "name": "highlight",
+        "value": "300ms",
+        "purpose": "A finding lit from an Explain citation."
+      },
+      {
+        "name": "scroll",
+        "value": "scrollIntoView smooth",
+        "purpose": "Share/Explain and cited findings scroll into view."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none; scroll-behavior: auto",
+        "purpose": "prefers-reduced-motion removes every transition and smooth scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "one-column",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ],
+    "layout": {
+      "barHeight": "56px",
+      "maxWidth": "1600px",
+      "columns": "4fr 8fr",
+      "gutter": "24px",
+      "verdictColumns": "5fr 6fr",
+      "railColumns": "2 equal, 24px gap (one column at 760px, 32px row gap)",
+      "singleTicketMaxWidth": "640px",
+      "ticketLineColumns": "28px 1fr auto",
+      "codeMaxHeight": "640px",
+      "textareaHeights": "Dockerfile 380px (300px at 900px, 220px at 760px); file list 180px; changed files and .dockerignore 84px",
+      "menuWidth": "min(380px, 90vw)",
+      "phoneGutter": "12px page, 16px panel"
+    }
+  },
+  "components": [
+    {
+      "name": "Bar Button",
+      "kind": "button",
+      "refersTo": "button-bar",
+      "description": "Header actions on the range-hood band: Examples, Share, Explain, each with a 16px stroke icon.",
+      "html": "<div class=\"ds-bar\"><button class=\"ds-btn ds-btn-bar\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg> Share</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Barlow',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--hood,#24282b);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-bar{background:var(--hood,#24282b);padding:8px;}.ds-btn-bar{border-color:var(--on-hood-2,#b9c0c3);color:var(--on-hood,#eef0f0);}.ds-btn-bar:hover:not(:disabled){background:var(--hood-2,#383e42);}.ds-btn-bar:focus-visible{outline-color:var(--on-hood,#eef0f0);}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "The primary action in a panel: Make a link, Copy, Explain.",
+      "html": "<button class=\"ds-btn ds-btn-ink\">Make a link</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Barlow',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--hood,#24282b);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-btn-ink{background:var(--ink,#17191a);color:var(--sheet,#fbfbfa);}.ds-btn-ink:hover:not(:disabled){background:var(--hood,#24282b);}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action: Copy beside each suggested file.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\">Copy</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Barlow',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--hood,#24282b);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-btn-quiet{border-color:var(--ink-3,#636a6c);color:var(--ink,#17191a);background:var(--sheet,#fbfbfa);}.ds-btn-quiet:hover:not(:disabled){background:var(--sheet-2,#f0f1f0);}"
+    },
+    {
+      "name": "Preset Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Ready-made changes above the changed-files box; the matching preset is filled ink.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">One source file</button><button class=\"ds-chip\" aria-pressed=\"false\">The lockfile</button><button class=\"ds-chip\" aria-pressed=\"false\">The README</button></div>",
+      "css": ".ds-chips{display:flex;flex-wrap:wrap;gap:8px;}.ds-chip{min-height:32px;padding:0 12px;border:1px solid var(--ink-3,#636a6c);border-radius:0;background:var(--sheet,#fbfbfa);color:var(--ink,#17191a);font-family:var(--sans,'Barlow',system-ui,sans-serif);font-size:0.9375rem;cursor:pointer;}.ds-chip[aria-pressed=true]{border-color:var(--ink,#17191a);background:var(--ink,#17191a);color:var(--sheet,#fbfbfa);}.ds-chip:focus-visible{outline:2px solid var(--hood,#24282b);outline-offset:2px;}"
+    },
+    {
+      "name": "Dockerfile Textarea",
+      "kind": "input",
+      "refersTo": "input-code",
+      "description": "The Dockerfile, file list, changed files and .dockerignore boxes.",
+      "html": "<textarea class=\"ds-code-input\" spellcheck=\"false\" wrap=\"off\">FROM node:latest\nWORKDIR /app\nCOPY . .\nRUN npm ci &amp;&amp; npm run build</textarea>",
+      "css": ".ds-code-input{width:100%;height:120px;padding:12px;border:1px solid var(--ink-3,#636a6c);border-radius:0;background:var(--sheet,#fbfbfa);color:var(--ink,#17191a);font:400 0.8125rem/1.6 var(--mono,'Martian Mono',ui-monospace,monospace);resize:vertical;}.ds-code-input:focus{border-color:var(--ink,#17191a);outline:none;}"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Every reading and input panel: sheet with a 1px rule and a shaded title strip.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">Findings <span class=\"ds-count\">3</span></h2><p class=\"ds-panel-body\">Copies the whole project before dependencies install.</p></section>",
+      "css": ".ds-panel{border:1px solid var(--rule,#c4c8c8);background:var(--sheet,#fbfbfa);color:var(--ink,#17191a);font-family:var(--sans,'Barlow',system-ui,sans-serif);}.ds-panel-title{margin:0;padding:12px 24px;border-bottom:1px solid var(--rule,#c4c8c8);background:var(--sheet-2,#f0f1f0);font-size:1.1875rem;font-weight:700;line-height:1.3;}.ds-count{margin-left:4px;color:var(--ink-3,#636a6c);font-weight:400;}.ds-panel-body{margin:0;padding:16px 24px 24px;}"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Share and Explain as two full-width tabs; the selected one carries a 3px inset ink rule on top.",
+      "html": "<div class=\"ds-tablist\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\" class=\"ds-tab is-on\">Share</button><button role=\"tab\" aria-selected=\"false\" class=\"ds-tab\">Explain</button></div>",
+      "css": ".ds-tablist{display:flex;border:1px solid var(--rule,#c4c8c8);}.ds-tab{flex:1;min-height:44px;border:0;background:var(--sheet-2,#f0f1f0);color:var(--ink-2,#474d4f);font:700 1rem var(--sans,'Barlow',system-ui,sans-serif);cursor:pointer;}.ds-tab+.ds-tab{border-left:1px solid var(--rule,#c4c8c8);}.ds-tab.is-on{background:var(--sheet,#fbfbfa);color:var(--ink,#17191a);box-shadow:inset 0 3px 0 var(--ink,#17191a);}.ds-tab:focus-visible{outline:2px solid var(--hood,#24282b);outline-offset:-2px;}"
+    },
+    {
+      "name": "Ticket on the Rail",
+      "kind": "custom",
+      "refersTo": "ticket",
+      "description": "The signature: a thermal ticket with a torn top edge hung by a clip from the steel rod; held lines plain, fired lines on the amber band, the stamp where the prep was lost, the fire-time bar at the foot.",
+      "html": "<div class=\"ds-pass\"><div class=\"ds-rail\"><article class=\"ds-ticket\"><header class=\"ds-thead\"><span class=\"ds-seq\">No. 1</span><h3>This Dockerfile</h3><p class=\"ds-order\">Order: src/routes/orders.ts</p></header><p class=\"ds-tear\">FROM node:latest</p><ol class=\"ds-items\"><li class=\"ds-item\"><span class=\"ds-ln\">6</span><span>WORKDIR /app</span><span class=\"ds-held\">held</span></li><li class=\"ds-item is-fired\"><span class=\"ds-ln\">7</span><span>COPY . .</span><span class=\"ds-fire\">fire 1s</span><span class=\"ds-stamp\">Prep lost here: <span class=\"ds-m\">copies src/routes/orders.ts</span></span></li><li class=\"ds-item is-fired\"><span class=\"ds-ln\">8</span><span>RUN npm ci</span><span class=\"ds-fire\">fire 65s</span></li></ol><footer class=\"ds-tfoot\"><span>Fire time</span><span class=\"ds-mono\">~66s <span class=\"ds-of\">of 99s</span></span><span class=\"ds-scale\"><span class=\"ds-cold\" style=\"width:100%\"><span class=\"ds-hot\" style=\"width:67%\"></span></span></span></footer></article></div></div>",
+      "css": ".ds-pass{padding:16px 24px 24px;border:1px solid var(--steel,#8e9596);background:var(--pass,#cfd4d4);font-family:var(--sans,'Barlow',system-ui,sans-serif);color:var(--ink,#17191a);}.ds-rail{position:relative;padding-top:16px;max-width:420px;}.ds-rail::before{content:'';position:absolute;top:0;left:-8px;right:-8px;height:10px;border:1px solid var(--ink-3,#636a6c);background:linear-gradient(var(--steel-lit,#c9cecf),var(--steel,#8e9596));}.ds-ticket{position:relative;border:1px solid var(--rule,#c4c8c8);border-top:0;background:var(--paper,#fffefa);}.ds-ticket::after{content:'';position:absolute;top:-18px;left:calc(50% - 14px);width:28px;height:22px;border:1px solid var(--ink-3,#636a6c);background:var(--steel-lit,#c9cecf);}.ds-ticket::before{content:'';position:absolute;top:-6px;left:0;right:0;height:6px;background:linear-gradient(135deg,transparent 4px,var(--paper,#fffefa) 0) 0 0/8px 6px repeat-x,linear-gradient(225deg,transparent 4px,var(--paper,#fffefa) 0) 4px 0/8px 6px repeat-x;}.ds-thead{display:grid;gap:2px;padding:12px 16px;border-bottom:2px solid var(--ink,#17191a);}.ds-thead h3{margin:0;font-size:1.1875rem;}.ds-seq{justify-self:end;margin-bottom:-22px;color:var(--ink-2,#474d4f);font:0.75rem var(--mono,'Martian Mono',ui-monospace,monospace);}.ds-order{margin:0;color:var(--ink-2,#474d4f);font:0.75rem var(--mono,'Martian Mono',ui-monospace,monospace);}.ds-tear{margin:0;padding:8px 16px;border-bottom:1px dashed var(--ink-3,#636a6c);font:700 0.75rem var(--mono,'Martian Mono',ui-monospace,monospace);}.ds-items{margin:0;padding:4px 0;list-style:none;}.ds-item{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:0 8px;align-items:baseline;padding:4px 16px;font:0.8125rem var(--mono,'Martian Mono',ui-monospace,monospace);}.ds-ln{color:var(--ink-3,#636a6c);text-align:right;}.ds-held{color:var(--ink-2,#474d4f);}.ds-item.is-fired{background:var(--amber-tint,#fcefdf);}.ds-item:not(.is-fired)+.ds-item.is-fired{border-top:1px solid var(--amber,#d9730d);}.ds-fire{color:var(--amber-ink,#9c4f00);font-weight:700;}.ds-stamp{grid-column:2/-1;justify-self:start;margin:4px 0;padding:2px 8px;border:2px solid var(--amber-ink,#9c4f00);color:var(--amber-ink,#9c4f00);font:700 0.875rem var(--sans,'Barlow',system-ui,sans-serif);transform:rotate(-1deg);}.ds-m{font:400 0.75rem var(--mono,'Martian Mono',ui-monospace,monospace);}.ds-tfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;row-gap:8px;padding:12px 16px;border-top:2px solid var(--ink,#17191a);font-weight:700;}.ds-mono{font-family:var(--mono,'Martian Mono',ui-monospace,monospace);font-size:0.8125rem;}.ds-of{color:var(--ink-2,#474d4f);font-weight:400;}.ds-scale{flex-basis:100%;height:10px;}.ds-cold{display:block;height:100%;border:1px solid var(--ink,#17191a);}.ds-hot{display:block;height:100%;background:var(--amber,#d9730d);}"
+    },
+    {
+      "name": "Severity Tag",
+      "kind": "chip",
+      "refersTo": "severity-high",
+      "description": "Square severity tags: High filled red, Medium outlined ink, Low dashed second ink.",
+      "html": "<span class=\"ds-sev ds-sev-high\">High</span> <span class=\"ds-sev ds-sev-medium\">Medium</span> <span class=\"ds-sev ds-sev-low\">Low</span>",
+      "css": ".ds-sev{display:inline-block;padding:1px 6px;border:1px solid var(--ink-2,#474d4f);border-radius:0;font:700 0.8125rem var(--sans,'Barlow',system-ui,sans-serif);white-space:nowrap;color:var(--ink,#17191a);}.ds-sev-high{border-color:var(--red,#b3261e);background:var(--red,#b3261e);color:var(--sheet,#fbfbfa);}.ds-sev-medium{border-color:var(--ink,#17191a);}.ds-sev-low{border-style:dashed;}"
+    },
+    {
+      "name": "Changed Line",
+      "kind": "custom",
+      "refersTo": "changed-line",
+      "description": "A new line in the suggested Dockerfile: ballpoint tint, bold blue source, a blue \"new\" marker.",
+      "html": "<table class=\"ds-lines\"><tr><td class=\"ds-ln\">7</td><td class=\"ds-chg\"></td><td class=\"ds-src\">WORKDIR /app</td></tr><tr class=\"is-changed\"><td class=\"ds-ln\">8</td><td class=\"ds-chg\"><span class=\"ds-new\">new</span></td><td class=\"ds-src\">COPY package.json package-lock.json ./</td></tr></table>",
+      "css": ".ds-lines{width:100%;border:1px solid var(--ink-3,#636a6c);border-collapse:collapse;background:var(--sheet,#fbfbfa);}.ds-lines td{padding:0 8px;vertical-align:top;}.ds-ln{width:1%;color:var(--ink-3,#636a6c);font:0.75rem var(--mono,'Martian Mono',ui-monospace,monospace);text-align:right;}.ds-chg{width:1%;}.ds-new{color:var(--pen,#1f4fb3);font:700 0.75rem var(--sans,'Barlow',system-ui,sans-serif);}.ds-src{font:0.8125rem/1.6 var(--mono,'Martian Mono',ui-monospace,monospace);white-space:pre;color:var(--ink,#17191a);}.is-changed td{background:var(--pen-tint,#e5ecfa);}.is-changed .ds-src{color:var(--pen,#1f4fb3);font-weight:700;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Pass at Service",
+    "overview": "Kiln draws a Docker build as a restaurant kitchen at service. The cache is the mise en place, everything prepped and held ready; a commit is an order; a step that reruns is fired from raw. The page is the pass: a brushed-stainless field with a steel rail, and on it one thermal ticket per build of this order, each line item printed either \"held\" (cached) or \"fire\" with its seconds (rebuilt). The item where the prep was lost carries a rubber stamp naming why. The corrected Dockerfile hangs beside it as a second ticket for the same order, its moved lines written over in the chef's ballpoint blue.\n\nThe world is stainless, paper and print. The shell is a dark range-hood steel band with pale lettering, the work area is pale brushed steel, panels are white sheet with 1px rules, and the tickets are warm thermal paper with a torn top edge, held to a steel rod by a small clip. Words are set in Barlow, a plain grotesque in the manner of kitchen labelling; everything printed from the Dockerfile (steps, paths, line numbers, seconds, counts) is Martian Mono. The interface is dense and operational and re-reads the build as the engineer types. It refuses the category default for build tools: a dark terminal with a scrolling log, green CACHED and red error lines.\n\nColour is a heat-and-ink vocabulary with three owners. Heat-lamp amber belongs to firing: the band behind a fired line, its seconds, the stamp where the prep was lost, the fire-time bar and the fire time in the verdict. Ballpoint blue belongs to the chef's corrections: the corrected ticket's title, its moved lines, the list of changes and the new lines of the suggested files. Danger red belongs to high findings. Everything else is ink on paper or steel.",
+    "keyCharacteristics": [
+      "Range-hood steel header band; brushed stainless ground; white sheet panels with 1px rules; square corners everywhere.",
+      "The ticket rail: thermal tickets with a torn top edge hung from a steel rod, two side by side at one scale.",
+      "Three owned colours (amber, blue, red), each with one meaning and always beside a word.",
+      "Two fonts with fixed roles: Barlow for every sentence, Martian Mono for everything printed on the ticket.",
+      "Rank carried by weight, rules and the heavy 2px ticket rules, not by size.",
+      "No shadows; no rounded corners; no green."
+    ],
+    "rules": [
+      {
+        "name": "The Three Heats Rule",
+        "body": "Amber means a step fired (its band, its seconds, the stamp, the fire-time bar); blue means the chef corrected it; red means a high finding. None of the three appears as decoration, brand colour or hover.",
+        "section": "colors"
+      },
+      {
+        "name": "The Word Beside It Rule",
+        "body": "No colour tells a state alone. A fired line says \"fire\", a held line says \"held\", a moved line says \"corrected\", a new line says \"new\", a red tag says \"High\", and a skipped stage says \"not on this order\".",
+        "section": "colors"
+      },
+      {
+        "name": "The No Green Rule",
+        "body": "Held is drawn in ink on paper. Nothing in Kiln is green, and nothing reads as a terminal's CACHED.",
+        "section": "colors"
+      },
+      {
+        "name": "The Printed On The Ticket Rule",
+        "body": "Anything taken from the Dockerfile or the build (an instruction, path, stage name, line number, seconds, count) is Martian Mono; every sentence Kiln writes is Barlow.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fixed Steps Rule",
+        "body": "Mono never scales fluidly; it sits on 0.75, 0.8125 and 0.875rem. Only the verdict sentence uses clamp().",
+        "section": "typography"
+      },
+      {
+        "name": "The Same Plate Rule",
+        "body": "The two tickets hang at the same scale on the same ground, and both fire-time bars are drawn against one scale, the larger cold build, so they compare at a glance.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hung Not Lifted Rule",
+        "body": "Nothing floats. A surface is promoted by material (paper on steel), a heavier rule or a shaded strip, never by shadow. The Examples menu is a white sheet with a 1px ink border and no shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep amber for fired steps, their seconds, the stamp and the fire-time bar; blue for the chef's corrections; red for high findings; ink for everything else.",
+      "Do print every state as a word beside its colour: \"held\", \"fire Ns\", \"corrected\", \"new\", \"High\", \"not on this order\".",
+      "Do set every value from the Dockerfile or the build in Martian Mono at its fixed steps, and every sentence in Barlow.",
+      "Do hang both tickets at one scale and draw both fire-time bars against the larger cold build.",
+      "Do close a ticket's head and foot with 2px ink rules and part stages with dashed tear lines.",
+      "Do order a single column with the Dockerfile first, then the order, then the reading, then the project files and tabs."
+    ],
+    "donts": [
+      "Don't draw a dark terminal, a scrolling build log, green CACHED or red error lines.",
+      "Don't add shadows or rounded corners to panels, tickets, buttons, chips, tags or inputs; the only gradient is the steel rod's shading.",
+      "Don't use red for form errors or the problems list; errors are ink in a bordered box.",
+      "Don't use amber or blue as accents, highlights, hover states or brand colour.",
+      "Don't scale the mono face fluidly or set either face at weights the build does not load (400 and 700 only)."
+    ]
+  }
+}
