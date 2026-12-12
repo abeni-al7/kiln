@@ -1,0 +1,6 @@
+{
+  "name": "kiln",
+  "private": true,
+  "type": "module",
+  "workspaces": ["core", "web"]
+}
