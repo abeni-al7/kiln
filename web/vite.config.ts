@@ -6,6 +6,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   server: { port: 5230, watch: { ignored: ['!**/core/src/**'] }, fs: { allow: ['..'] } },
-  build: { outDir: 'dist', emptyOutDir: true, sourcemap: false },
+  // Fonts must come from the site itself: the CSP allows font-src 'self' only, not data: URIs.
+  build: { outDir: 'dist', emptyOutDir: true, sourcemap: false, assetsInlineLimit: 0 },
   test: { environment: 'node', include: ['test/**/*.test.ts'] },
 })
